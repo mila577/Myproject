@@ -1,0 +1,52 @@
+h1{
+    color: chocolate;
+    text-align: center;
+    margin: 0%;
+    padding: auto;
+}
+.div{
+ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 10pix;
+    width: 440px; height: 40px;
+}
+}
+body {
+    background-image: url("computer-on-table-row-in-the-computer-class-photo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+p{
+    color: #f1f1f1;
+    text-align: center;
+}
+ul{
+    color: 
+    wheat;
+    text-align: center;
+}
+button {
+    color:white;
+    border-bottom: 0cap;
+    border-style: groove;
+    background-color: black;
+}
+ol{
+    text-align: center;
+    color: blueviolet;
+}
+b{
+    text-align: center;
+    color: blueviolet;
+}
+select{
+    border-bottom: 0in;
+    box-shadow: 20cm;
+    border-color: crimson;
+}
+button:hover{
+    background-color: red;
+}
